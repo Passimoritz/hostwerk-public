@@ -620,7 +620,7 @@
       "en": "Real mailboxes with your own domain: Stalwart or Apache James – setup, mailboxes, DKIM/SPF/DMARC with every DNS record to copy, mail program settings and a test mail. The mail catcher for development stays in Hostwerk."
     },
     "author": "Hostwerk",
-    "version": "1.4.0",
+    "version": "1.4.1",
     "page": true,
     "widget": false,
     "service": false,
@@ -631,22 +631,22 @@
     "sdkVersion": null,
     "supportedFrom": null,
     "homepage": "https://github.com/Passimoritz/hostwerk-ext-mail-server",
-    "icon": "https://raw.githubusercontent.com/Passimoritz/hostwerk-ext-mail-server/v1.4.0/icon.svg",
-    "download": "https://github.com/Passimoritz/hostwerk-ext-mail-server/releases/download/v1.4.0/mail-server-1.4.0.zip",
-    "sha256": "9ea34bc7470512cfd8e4f260eaebab351f9a914372b4f4fc3d29c0fdbdc62c5a",
+    "icon": "https://raw.githubusercontent.com/Passimoritz/hostwerk-ext-mail-server/v1.4.1/icon.svg",
+    "download": "https://github.com/Passimoritz/hostwerk-ext-mail-server/releases/download/v1.4.1/mail-server-1.4.1.zip",
+    "sha256": "aea5249f96a2adc3142e23a4656805c99c684283208c6cb40a2f3dc8a3be0ace",
     "score": 100,
-    "released": "2026-11-23",
+    "released": "2026-12-24",
     "category": "communication",
     "color": "#0d9488",
-    "banner": "https://raw.githubusercontent.com/Passimoritz/hostwerk-ext-mail-server/v1.4.0/banner.svg",
+    "banner": "https://raw.githubusercontent.com/Passimoritz/hostwerk-ext-mail-server/v1.4.1/banner.svg",
     "screenshots": [
-      "https://raw.githubusercontent.com/Passimoritz/hostwerk-ext-mail-server/v1.4.0/docs/screenshot.png",
-      "https://raw.githubusercontent.com/Passimoritz/hostwerk-ext-mail-server/v1.4.0/docs/screenshot.de.png"
+      "https://raw.githubusercontent.com/Passimoritz/hostwerk-ext-mail-server/v1.4.1/docs/screenshot.png",
+      "https://raw.githubusercontent.com/Passimoritz/hostwerk-ext-mail-server/v1.4.1/docs/screenshot.de.png"
     ],
     "requires": {},
     "replaces": [],
     "native": true,
-    "changelog": "https://raw.githubusercontent.com/Passimoritz/hostwerk-ext-mail-server/v1.4.0/CHANGELOG.md"
+    "changelog": "https://raw.githubusercontent.com/Passimoritz/hostwerk-ext-mail-server/v1.4.1/CHANGELOG.md"
   },
   {
     "id": "mail-stats",
